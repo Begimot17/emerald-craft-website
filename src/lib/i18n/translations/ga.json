@@ -1,0 +1,108 @@
+{
+  "nav": {
+    "services": "Seirbhísí",
+    "portfolio": "Punann",
+    "contact": "Teagmháil"
+  },
+  "hero": {
+    "badge": "Árachaithe & Deimhnithe go hÉireann",
+    "title": "Do Fhís a Thógáil ar fud na hÉireann",
+    "subtitle": "Tógáil ardchaighdeáin, athchóiriú agus síntí. Deimhnithe Safe Electric, cláraithe CIRI, árachas dliteanais €6.5m.",
+    "cta": "Faigh Sliocht Saor in Aisce"
+  },
+  "trust": {
+    "electric": { "title": "Safe Electric", "desc": "Conraitheoir leictreach cláraithe" },
+    "ciri": { "title": "Cláraithe CIRI", "desc": "Clár Tionscail Tógála na hÉireann" },
+    "insurance": { "title": "€6.5m Árachaithe", "desc": "Árachas dliteanais phoiblí" }
+  },
+  "services": {
+    "title": "Ár Seirbhísí",
+    "subtitle": "Ó athchóiriú iomlán go siúinéireacht cruinn — déanaimid gach gné de do thionscadal.",
+    "renovations": {
+      "title": "Athchóiriú Iomlán",
+      "desc": "Seirbhísí athchóiriú iomlán intí agus seachtrach do mhaoine cónaitheacha agus tráchtála."
+    },
+    "extensions": {
+      "title": "Síntí Tí",
+      "desc": "Méadaigh do spás maireachtála le síntí ardchaighdeáin atá deartha le haghaidh leanúnachais."
+    },
+    "roofing": {
+      "title": "Díonta",
+      "desc": "Réitigh díonta gairmiúla lena n-áirítear deisiúcháin, athsholáthar agus suiteálacha nua."
+    },
+    "carpentry": {
+      "title": "Siúinéireacht",
+      "desc": "Obair siúinéireachta saincheaptha lena n-áirítear cistineacha, vardrúis, staighrí agus troscán."
+    }
+  },
+  "portfolio": {
+    "title": "Ár gCuid Oibre",
+    "subtitle": "Féach ar na hathruithe atá déanta againn d'úinéirí tí ar fud Bhaile Átha Cliath.",
+    "before": "Roimhe",
+    "after": "Ina dhiaidh",
+    "projects": [
+      { "title": "Athchóiriú Cistine", "location": "Baile Átha Cliath 15" },
+      { "title": "Síneadh Cúil", "location": "Baile Bhlainséir" },
+      { "title": "Athchóiriú Iomlán", "location": "Caisleán Cnucha" }
+    ]
+  },
+  "testimonials": {
+    "title": "Cad a Deir Ár gCliaint",
+    "subtitle": "Aiseolas fíor ó úinéirí tí ar fud Bhaile Átha Cliath.",
+    "items": [
+      {
+        "name": "Seán Murphy",
+        "location": "Baile Átha Cliath 15",
+        "text": "D'athraigh Emerald Craft ár gcistin go hiomlán. Bhí an fhoireann gairmiúil, glan agus chríochnaigh ar am. Níl mé sásta go leor!"
+      },
+      {
+        "name": "Aoife Kelly",
+        "location": "Baile Bhlainséir",
+        "text": "Fuaireamar síneadh cúil agus bhí cáilíocht na ceardaíochta iontach. Choinnigh siad ar an eolas sinn agus sheachaid siad díreach mar a gealladh."
+      },
+      {
+        "name": "Declan O'Brien",
+        "location": "Caisleán Cnucha",
+        "text": "Seirbhís iontach ó thús deireadh. Praghsáil an-iomaíoch agus tá an cheardaíocht ar fheabhas. Molaimid go mór é."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Déan Teagmháil",
+    "subtitle": "Réidh le do thionscadal a thosú? Déan teagmháil linn inniu le haghaidh comhairle agus sliocht saor in aisce.",
+    "address": "Baile Átha Cliath, Éire",
+    "phone": "+353 89 123 4567",
+    "whatsapp": "Teachtaireacht ar WhatsApp",
+    "form": {
+      "name": "D'Ainm",
+      "phone": "Uimhir Fóin",
+      "service": "Seirbhís Ag Teastáil",
+      "message": "Inis dúinn faoi do thionscadal",
+      "submit": "Seol Teachtaireacht",
+      "success": "Go raibh maith agat! Beidh muid i dteagmháil laistigh de 24 uair.",
+      "error": "Chuaigh rud éigin mícheart. Bain triail as arís.",
+      "services": [
+        "Athchóiriú Iomlán",
+        "Síneadh Tí",
+        "Díon",
+        "Siúinéireacht",
+        "Eile"
+      ],
+      "placeholders": {
+        "name": "Seán Ó Briain",
+        "phone": "+353 XX XXX XXXX",
+        "message": "Cur síos ar riachtanais do thionscadail..."
+      },
+      "errors": {
+        "nameRequired": "Tá ainm ag teastáil",
+        "phoneRequired": "Tá uimhir fóin ag teastáil",
+        "serviceRequired": "Roghnaigh seirbhís le do thoil",
+        "messageRequired": "Déan cur síos ar do thionscadal le do thoil"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Seirbhísí tógála ardchaighdeáin ar fud Bhaile Átha Cliath & Éire",
+    "copyright": "© 2025 Emerald Craft Construction. Gach ceart ar cosaint."
+  }
+}

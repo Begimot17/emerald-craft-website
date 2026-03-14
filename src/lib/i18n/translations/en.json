@@ -1,0 +1,108 @@
+{
+  "nav": {
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Fully Insured & Certified in Ireland",
+    "title": "Building Your Vision Across Ireland",
+    "subtitle": "Quality construction, renovation & extensions. Safe Electric certified, CIRI registered, €6.5m public liability insurance.",
+    "cta": "Get a Free Quote"
+  },
+  "trust": {
+    "electric": { "title": "Safe Electric", "desc": "Registered electrical contractor" },
+    "ciri": { "title": "CIRI Registered", "desc": "Construction Industry Register Ireland" },
+    "insurance": { "title": "€6.5m Insured", "desc": "Public liability insurance" }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "From full renovations to precision carpentry — we handle every aspect of your project with expertise and care.",
+    "renovations": {
+      "title": "Full Renovations",
+      "desc": "Complete interior and exterior renovation services for residential and commercial properties across Dublin and beyond."
+    },
+    "extensions": {
+      "title": "House Extensions",
+      "desc": "Expand your living space with high-quality extensions designed to seamlessly integrate with your existing home."
+    },
+    "roofing": {
+      "title": "Roofing",
+      "desc": "Professional roofing solutions including repairs, replacements, and new installations with premium materials."
+    },
+    "carpentry": {
+      "title": "Carpentry",
+      "desc": "Custom carpentry work including fitted kitchens, wardrobes, staircases, and bespoke furniture."
+    }
+  },
+  "portfolio": {
+    "title": "Our Work",
+    "subtitle": "See the transformations we've delivered for homeowners across Dublin.",
+    "before": "Before",
+    "after": "After",
+    "projects": [
+      { "title": "Kitchen Renovation", "location": "Dublin 15" },
+      { "title": "Rear Extension", "location": "Blanchardstown" },
+      { "title": "Full Refurbishment", "location": "Castleknock" }
+    ]
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Real feedback from homeowners we've worked with across Dublin.",
+    "items": [
+      {
+        "name": "Seán Murphy",
+        "location": "Dublin 15",
+        "text": "Emerald Craft transformed our kitchen completely. The team was professional, clean and finished on time. Couldn't be happier with the result!"
+      },
+      {
+        "name": "Aoife Kelly",
+        "location": "Blanchardstown",
+        "text": "We got a rear extension done and the quality of workmanship was outstanding. They kept us informed throughout and delivered exactly what was promised."
+      },
+      {
+        "name": "Declan O'Brien",
+        "location": "Castleknock",
+        "text": "Excellent service from start to finish. Very competitive pricing and the craftsmanship is top notch. Highly recommend for any renovation work."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Ready to start your project? Contact us today for a free consultation and quote.",
+    "address": "Dublin, Ireland",
+    "phone": "+353 89 123 4567",
+    "whatsapp": "Message on WhatsApp",
+    "form": {
+      "name": "Your Name",
+      "phone": "Phone Number",
+      "service": "Service Required",
+      "message": "Tell us about your project",
+      "submit": "Send Message",
+      "success": "Thank you! We'll be in touch within 24 hours.",
+      "error": "Something went wrong. Please try again.",
+      "services": [
+        "Full Renovation",
+        "House Extension",
+        "Roofing",
+        "Carpentry",
+        "Other"
+      ],
+      "placeholders": {
+        "name": "John Smith",
+        "phone": "+353 XX XXX XXXX",
+        "message": "Describe your project requirements..."
+      },
+      "errors": {
+        "nameRequired": "Name is required",
+        "phoneRequired": "Phone number is required",
+        "serviceRequired": "Please select a service",
+        "messageRequired": "Please describe your project"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Quality construction services across Dublin & Ireland",
+    "copyright": "© 2025 Emerald Craft Construction. All rights reserved."
+  }
+}
